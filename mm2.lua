@@ -52,7 +52,7 @@ local Misc = { InfJump = false, AntiAFK = false, AutoGun = false, SilentAim = fa
 local Movement = { Noclip = false, Fly = false, WalkSpeed = 16, JumpPower = 50, FlySpeed = 40 }
 local Farm = { On = false, Type = nil, ResetBag = false, ShootBag = false, KillAllBag = false }
 
-local FARM_SPEED = 20
+local FARM_SPEED = 25
 local FARM_DEPTH = 4
 local PANIC_KEY = Enum.KeyCode.P
 
